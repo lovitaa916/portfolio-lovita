@@ -1,0 +1,38 @@
+:root {
+  /* Core PDF Identity Colors */
+  --bg-cream: #F5EFE4;
+  --bg-cream-light: #FBF8F2;
+  --surface-card: #FFFDF9;
+  --navy: #1B264F;
+  --navy-deep: #131B3A;
+  --navy-muted: #42507D;
+
+  /* Requested Pastel Pink & Lavender Accents */
+  --pink-pastel: #F6D8E3;
+  --pink-soft: #FCEBF1;
+  --pink-accent: #C97694;
+  --lavender-pastel: #E6DDF7;
+  --lavender-soft: #F2EEFC;
+  --lavender-accent: #7F6BB8;
+
+  /* Borders & Shadows */
+  --border-navy: rgba(27, 38, 79, 0.88);
+  --border-subtle: rgba(27, 38, 79, 0.16);
+  --shadow-editorial: 0 14px 36px -14px rgba(27, 38, 79, 0.16);
+  --shadow-card: 6px 6px 0px rgba(230, 221, 247, 0.95);
+  --shadow-card-pink: 6px 6px 0px rgba(246, 216, 227, 0.95);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
+  --font-display: 'Oswald', 'Plus Jakarta Sans', sans-serif;
+
+  /* Spacing & Radii */
+  --radius-pill: 9999px;
+  --radius-card: 20px;
+  --radius-photo: 16px;
+  --max-width: 1160px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
